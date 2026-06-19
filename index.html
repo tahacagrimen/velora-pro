@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Velora Pro — Support</title>
+  <meta name="description" content="Support and help for Velora Pro — a GPS heads-up display, OBD2 scanner, dashcam, and garage logbook." />
+  <style>
+    :root{
+      --bg:#0A0A0A; --surface:#141414; --surface-alt:#1B1B1B;
+      --text:#F4F4F2; --muted:rgba(244,244,242,.6); --faint:rgba(244,244,242,.38);
+      --accent:#3AA0FF; --border:rgba(255,255,255,.08);
+    }
+    *{box-sizing:border-box}
+    html{-webkit-text-size-adjust:100%}
+    body{
+      margin:0; background:var(--bg); color:var(--text);
+      font:16px/1.65 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+      padding:0 20px;
+    }
+    .wrap{max-width:720px; margin:0 auto; padding:56px 0 80px}
+    .brand{display:flex; align-items:center; gap:12px; margin-bottom:8px}
+    .logo{width:34px;height:34px;border-radius:9px;border:1px solid var(--border);
+      background:linear-gradient(135deg,rgba(58,160,255,.25),rgba(58,160,255,.04));
+      display:flex;align-items:center;justify-content:center;font-weight:800;color:var(--accent)}
+    .wordmark{font-size:22px;font-weight:800;letter-spacing:-.4px}
+    .wordmark span{color:var(--accent)}
+    .tag{color:var(--muted); margin:6px 0 40px}
+    h2{font-size:13px;letter-spacing:1.4px;text-transform:uppercase;color:var(--faint);
+      margin:44px 0 14px;font-weight:700}
+    .card{background:var(--surface);border:1px solid var(--border);border-radius:16px;padding:22px 22px 8px}
+    .q{font-weight:600;margin:0 0 4px}
+    .a{color:var(--muted);margin:0 0 18px}
+    .a:last-child{margin-bottom:18px}
+    a{color:var(--accent);text-decoration:none}
+    a:hover{text-decoration:underline}
+    .contact{background:var(--surface);border:1px solid var(--border);border-radius:16px;
+      padding:22px;display:flex;flex-wrap:wrap;align-items:center;gap:14px;justify-content:space-between}
+    .contact .label{color:var(--muted);font-size:14px}
+    .btn{display:inline-block;background:var(--accent);color:#fff;font-weight:600;
+      padding:11px 20px;border-radius:12px}
+    .btn:hover{text-decoration:none;opacity:.92}
+    .muted{color:var(--muted)}
+    footer{margin-top:56px;padding-top:22px;border-top:1px solid var(--border);
+      color:var(--faint);font-size:13px;display:flex;flex-wrap:wrap;gap:14px;justify-content:space-between}
+    footer a{color:var(--faint)}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="brand">
+      <div class="logo">V</div>
+      <div class="wordmark">VELORA <span>PRO</span></div>
+    </div>
+    <p class="tag">A GPS heads-up display, OBD2 scanner, dashcam, and garage — all on your device.</p>
+
+    <div class="contact">
+      <span class="label">Need help, found a bug, or have a feature request?</span>
+      <a class="btn" href="mailto:tahacagrimen@gmail.com?subject=Velora%20Pro%20Support">Email support</a>
+    </div>
+    <p class="muted" style="font-size:14px;margin-top:12px">
+      We typically reply within a few days. Please include your device model and iOS version, and a short description of the issue.
+    </p>
+
+    <h2>Frequently asked</h2>
+    <div class="card">
+      <p class="q">Do I need any extra hardware?</p>
+      <p class="a">No — the heads-up display, dashcam, garage, and trips all work on your phone's GPS alone. The <strong>OBD2 diagnostics</strong> features (live engine data and fault codes) require a compatible <strong>ELM327 Bluetooth adapter</strong> plugged into your car's OBD2 port. The adapter is sold separately and is not included.</p>
+
+      <p class="q">Which OBD2 adapters are supported?</p>
+      <p class="a">Standard <strong>ELM327 Bluetooth Low Energy (BLE)</strong> adapters work on iPhone and Android; classic Bluetooth (SPP) adapters also work on Android. For the most reliable connection we recommend a quality adapter such as an OBDLink (genuine STN chip). Very cheap clones can be unreliable.</p>
+
+      <p class="q">My adapter won't connect.</p>
+      <p class="a">Make sure the adapter is firmly seated in the OBD2 port and the ignition is on (engine running is best), Bluetooth is enabled, and you've allowed Velora Pro's Bluetooth and Location permissions. Then open <em>Diagnose</em> or <em>Settings → Data source → OBD2 adapter</em> and scan again.</p>
+
+      <p class="q">Does the dashcam record sound?</p>
+      <p class="a">No. The dashcam records <strong>video only</strong> — the microphone is never used. Clips are saved in the app's private storage on your device, are never written to your photo library, and are never uploaded.</p>
+
+      <p class="q">How do I read or clear fault codes?</p>
+      <p class="a">Connect your adapter, then open <em>Diagnose → Fault codes</em>. Tap <em>Re-scan</em> to read stored and pending codes (with plain-language, make-specific descriptions), or <em>Clear</em> to reset them.</p>
+
+      <p class="q">Where is my data stored?</p>
+      <p class="a">Everything stays on your device — your settings, garage, trips, and dashcam clips. There is no account, no analytics, no ads, and no tracking, and nothing is uploaded. Deleting the app removes all of it.</p>
+
+      <p class="q">Can I change the language?</p>
+      <p class="a">Velora Pro follows your device language on first launch and supports English, Turkish, German, French, Italian, and Spanish. You can also switch it manually in <em>Settings → Language</em>.</p>
+    </div>
+
+    <h2>Safety</h2>
+    <div class="card">
+      <p class="a">Set up Velora Pro before you drive and mount your phone securely. Do not interact with your phone while driving — always follow local laws and keep your attention on the road.</p>
+    </div>
+
+    <footer>
+      <span>© 2026 Taha Çağrı Men</span>
+      <span><a href="privacy.html">Privacy Policy</a> · <a href="mailto:tahacagrimen@gmail.com">tahacagrimen@gmail.com</a></span>
+    </footer>
+  </main>
+</body>
+</html>
